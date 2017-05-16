@@ -1,4 +1,5 @@
 Welcome to the mackenzie-rebecca-webdev wiki!
+
 Information requested for assignment 1:
 
 Say something about yourself:
