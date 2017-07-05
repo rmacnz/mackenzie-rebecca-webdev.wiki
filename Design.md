@@ -1,1 +1,1 @@
-[[UML Diagram|UMLDiagram.pdf]]
+[UML Diagram](https://github.com/rmacnz/mackenzie-rebecca-webdev/blob/master/UMLDiagram.pdf)
