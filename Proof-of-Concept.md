@@ -1,0 +1,1 @@
+[Here](https://mackenzie-rebecca-webdev.herokuapp.com/project/) is a link to my project proof of concept. You can search for events on the Fundies 1 staff calendar (including labs and lectures which are the only events I know about so far). You can click an event on the left hand side for more detailed information on the right hand side.
