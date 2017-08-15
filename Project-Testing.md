@@ -51,13 +51,13 @@ TESTING INSTRUCTIONS
 
       Clicking on an offer in the offer search brings you to the offer detail page. If you are logged in you may be able to respond to the offer. If it is a BUY offer you should see an option to sell and if it is a SELL offer you should see an option to buy.
 
-      To respond to a buy offer you must: be logged in, be able to view the item (if you are a non-member you cannot buy a members only item), and have the item in the requested quantity in your inventory.
+      To respond to a buy offer you must: be logged in, be able to view the item (if you are a non-member you cannot buy a members only item), and have the item in the requested quantity in your inventory. An admin can respond to any open buy offer even it is for a members item or they don't have the item.
 
-      To respond to a sell offer you must: be logged in, be able to view the item, and have enough money to purchase the items in the offer.
+      To respond to a sell offer you must: be logged in, be able to view the item, and have enough money to purchase the items in the offer. An admin can respond to any open sell offer even if it is for a members item or they don't have the money.
 
-      After you respond to a buy offer: the items requested will be removed from your inventory, you will gain the amount of gold the buyer offered, and you should see this offer in your profile under the "Sells" section since you were the seller. In addition whoever created the offer will have the items added to their inventory and they will see the offer in the "Buys" section of their profile.
+      After you respond to a buy offer: the items requested will be removed from your inventory, you will gain the amount of gold the buyer offered, and you should see this offer in your profile under the "Sells" section since you were the seller. In addition whoever created the offer will have the items added to their inventory and they will see the offer in the "Buys" section of their profile. If you are an admin user you will see the offer on your profile but no other updates will occur.
 
-      After you respond to a sell offer: the gold requested will be removed from your account, your inventory will be updated to include the items in the offer, and you should see this offer in your profile under the "Buys" section since you were the buyer. In addition whoever created the offer will have the gold added to their account and the items removed and they will see the offer in the "Sells" section of their profile.
+      After you respond to a sell offer: the gold requested will be removed from your account, your inventory will be updated to include the items in the offer, and you should see this offer in your profile under the "Buys" section since you were the buyer. In addition whoever created the offer will have the gold added to their account and the items removed and they will see the offer in the "Sells" section of their profile. If you are an admin user you will see the offer on your profile but no other updates will occur.
 
   4D. CREATING AN OFFER
 
@@ -65,13 +65,13 @@ TESTING INSTRUCTIONS
 
      To create an offer first log in as the user you want to create the offer. Then go to the home page and click "Offers". This takes you to the offer search page. When you are logged in you will see a "Create Offer" button at the top of this page. Click this to go to the offer creation page. Provide the type of offer (buy or sell), the item to buy/sell, how many to buy/sell, and the price per item. Click "Create" and if it is a valid offer it will be created.
 
-    To create a buy offer you must have enough gold to buy what you are requesting and you must be able to view the item (no buying members items as a non-member). After you create the offer this gold will be removed from your account and the offer will show up in the "In Progress" section of your profile.
+    To create a buy offer you must have enough gold to buy what you are requesting and you must be able to view the item (no buying members items as a non-member). After you create the offer this gold will be removed from your account and the offer will show up in the "In Progress" section of your profile. If you are an admin user you will see the offer on your profile but no other updates will occur.
 
-    To create a sell offer you must have the items you are trying to sell in the quantity specified (at least). These items will not be removed from your inventory until the offer is accepted by another user. After you create the offer it will show up in the "In Progress" section of your profile.
+    To create a sell offer you must have the items you are trying to sell in the quantity specified (at least). These items will not be removed from your inventory until the offer is accepted by another user. After you create the offer it will show up in the "In Progress" section of your profile. If you are an admin user you will see the offer on your profile but no other updates will occur.
 
    See (4A) for more information about selecting an item during offer creation (it is the same process as offer search except the button will say "return to offer creation").
 
-   You can also create an offer from the item detail page by clicking the "Create an offer with this item" button.
+   You can also create an offer from the item detail page by clicking the "Create an offer with this item" button
 
 
 5. PROFILE PAGE
