@@ -89,7 +89,7 @@ TESTING INSTRUCTIONS
 
 6. EDIT USER INFORMATION
 
-  To edit the information for your account go to the profile page (see 5) and click the "Edit my information" button at the bottom of the page. You can then change your email address, first name, and last name. You cannot change your username or password.
+  To edit the information for your account go to the profile page (see 5) and click the "Edit my information" button at the bottom of the page. You can then change your email address, first name, and last name. You cannot change your username or password. You can also delete your account using the big red button at the bottom of the page. A user cannot edit the information for another user or delete their account unless they are an admin.
 
 
 7. MANAGE USERS
