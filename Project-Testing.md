@@ -32,7 +32,7 @@ TESTING INSTRUCTIONS
 
 2. REGISTER
 
-  You should be able to register any username/password as a user. However you cannot create admin accounts and you can only create member accounts with the username of a real runescape member. For example I happen to know that b0aty is the username of a member so you can try registering that to make sure it shows up as a member. Anyone who registers is awarded 1000 gold to start. You may need to run chrome with some security disabled. Not sure why this is but the command is here just in case: chrome.exe --user-data-dir="C:/Chrome dev session" --disable-web-security
+  You should be able to register any username/password as a user. However you cannot create admin accounts and you can only create member accounts with the username of a real runescape member. For example I happen to know that b0aty is the username of a member so you can try registering that to make sure it shows up as a member. Anyone who registers is awarded 1000 gold to start.
 
 
 3. SEARCH FOR ITEMS
