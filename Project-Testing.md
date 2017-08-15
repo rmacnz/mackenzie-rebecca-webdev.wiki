@@ -32,7 +32,7 @@ TESTING INSTRUCTIONS
 
 2. REGISTER
 
-  You should be able to register any username/password as a user. However you cannot create admin accounts and you can only create member accounts with the username of a real runescape member. For example I happen to know that b0aty is the username of a member so you can try registering that to make sure it shows up as a member. Anyone who registers is awarded 1000 gold to start.
+  You should be able to register any username/password as a user. However you cannot create admin accounts and you can only create member accounts with the username of a real runescape member. For example I happen to know that b0aty and abc are the usernames of members so you can try registering that to make sure it shows up as a member. Anyone who registers is awarded 1000 gold to start.
 
 
 3. SEARCH FOR ITEMS
