@@ -6,6 +6,15 @@ For viewing details of a domain object see (3) to search for an item (then click
 
 For viewing all domain objects related to a user see (5) the profile page
 
+For a user viewing all other users see (7) to manage users.
+
+For a user related to a domain object see (4D) to create an offer
+
+For a domain object related to a domain object see (4D) to create an offer (which has an item)
+
+For administrative user management (list all users, update/delete other users) see (7) to manage users.
+
+
 TESTING INSTRUCTIONS
 
 1. LOGIN
