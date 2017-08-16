@@ -54,7 +54,7 @@ TESTING INSTRUCTIONS
 
   4B. EXAMPLE OFFERS
 
-      Todo
+      There are a couple of offers already on the site. One is a members only offer for a Cannonball (in the Ammo category). It is not complete. And one is an offer for a Baked Potato (in the Food and drink category) and is already complete.
 
   4C. OFFER DETAIL PAGE AND RESPONDING TO AN OFFER
 
